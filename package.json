@@ -1,0 +1,16 @@
+{
+  "name": "prime-number-checker",
+  "version": "1.0.0",
+  "description": "A Node.js module to check if a number is prime",
+  "keywords": [
+    "prime#",
+    "prime#checker"
+  ],
+  "license": "MIT",
+  "author": "Alejandro Allen",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
